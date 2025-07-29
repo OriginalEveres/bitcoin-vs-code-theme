@@ -107,7 +107,21 @@
     "pickerGroup.border": "#f7931a33",
     "notifications.border": "#f7931a33",
     "notificationCenter.border": "#f7931a33",
-    "notificationToast.border": "#f7931a33"
+    "notificationToast.border": "#f7931a33",
+    "input.background": "#1a1a1a",
+    "input.foreground": "#e0e0e0",
+    "input.placeholderForeground": "#888888",
+    "inputOption.activeBorder": "#f7931a",
+    "inputOption.activeBackground": "#f7931a44",
+    "inputOption.activeForeground": "#000000",
+    "inputValidation.errorBackground": "#ff5370",
+    "inputValidation.errorBorder": "#ff5370",
+    "inputValidation.warningBackground": "#ffcb6b",
+    "inputValidation.warningBorder": "#ffcb6b",
+    "chat.requestBackground": "#1a1a1a",
+    "chat.requestBorder": "#f7931a",
+    "chat.avatarBackground": "#f7931a",
+    "chat.avatarForeground": "#000000"
   },
   "tokenColors": [
     {
