@@ -129,7 +129,7 @@
       "scope": ["comment", "punctuation.definition.comment"],
       "settings": {
         "fontStyle": "italic",
-        "foreground": "#3a4a54"
+        "foreground": "#6a7a84"
       }
     },
     {
@@ -158,6 +158,19 @@
       "scope": ["keyword", "storage.type", "storage.modifier"],
       "settings": {
         "foreground": "#C792EA"
+      }
+    },
+    {
+      "name": "Import/Export Keywords",
+      "scope": [
+        "keyword.control.import",
+        "keyword.control.export",
+        "keyword.control.from",
+        "keyword.control.as",
+        "keyword.control.default"
+      ],
+      "settings": {
+        "foreground": "#f7931a"
       }
     },
     {
@@ -356,6 +369,18 @@
       }
     },
     {
+      "name": "This/Self Keywords",
+      "scope": [
+        "variable.language.this",
+        "variable.language.self",
+        "variable.language.super"
+      ],
+      "settings": {
+        "fontStyle": "italic",
+        "foreground": "#f7931a"
+      }
+    },
+    {
       "name": "Inserted",
       "scope": ["markup.inserted"],
       "settings": {
@@ -405,7 +430,22 @@
       ],
       "settings": {
         "fontStyle": "italic",
-        "foreground": "#82AAFF"
+        "foreground": "#f7931a"
+      }
+    },
+    {
+      "name": "Special Keywords & Operators",
+      "scope": [
+        "keyword.operator.new",
+        "keyword.operator.expression.typeof",
+        "keyword.operator.expression.instanceof",
+        "keyword.control.conditional",
+        "keyword.control.loop",
+        "storage.modifier.async",
+        "storage.type.function.arrow"
+      ],
+      "settings": {
+        "foreground": "#f7931a"
       }
     },
     {
