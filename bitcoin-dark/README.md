@@ -1,4 +1,17 @@
-# bitcoin-dark README
+# Bitcoin Dark Theme
+
+A Visual Studio Code theme inspired by Bitcoin colors, embodying the spirit of decentralization and freedom.
+
+## Freedom Statement
+
+Freedom is everything. We should not be limited until we limit other's freedom. Just as Bitcoin represents financial freedom and decentralization, this theme celebrates the freedom to create, code, and express ideas without boundaries.
+
+## Installation
+
+1. Open Visual Studio Code
+2. Go to Extensions (Ctrl+Shift+X)
+3. Search for "bitcoin-dark" 
+4. Click Install
 
 ## Working with Markdown
 
@@ -13,4 +26,4 @@ You can author your README using Visual Studio Code. Here are some useful editor
 * [Visual Studio Code's Markdown Support](http://code.visualstudio.com/docs/languages/markdown)
 * [Markdown Syntax Reference](https://help.github.com/articles/markdown-basics/)
 
-**Enjoy!**
+**Enjoy coding with freedom!**
