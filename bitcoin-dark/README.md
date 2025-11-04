@@ -1,10 +1,11 @@
-# Bitcoin Dark Theme
+# Bitcoin inspired Dark Theme
 
-A Bitcoin-inspired dark theme for Visual Studio Code featuring the Bitcoin orange color.
+A Bitcoin-inspired dark theme for Visual Studio Code featuring the Bitcoin alike color pallete.
 
 > _"The root problem with conventional currency is all the trust that's required to make it work."_ - Satoshi Nakamoto
 
-**TODO SCREENSHOT**
+![Bitcoin Dark Theme Mockup](mockup.jpg)
+![Bitcoin Dark Theme Screenshot](screenshot.png)
 
 ## Features
 
@@ -33,19 +34,14 @@ A Bitcoin-inspired dark theme for Visual Studio Code featuring the Bitcoin orang
 
 ## Installation
 
-You can install this 
+You can install this via VS Code extensions or manualy by following the steps below...
 
 ### Manual Installation
 
-1. Download the `.vsix` file
-2. Open VS Code
-3. Press `Ctrl+Shift+P` (Cmd+Shift+P on macOS)
-4. Type "Extensions: Install from VSIX"
-5. Select the downloaded `.vsix` file
-
-## About Bitcoin
-
-Bitcoin, in my opinion, represents freedom, decentralization, and innovation. This theme is to anyone who is on the same "wave."
+1. Clone the repository
+2. Install vsce `npm install -g @vscode/vsce`
+3. Run `vsce package`
+4. Now you can manually install the .vsix file into your VS Code
 
 ## Learn More About Bitcoin
 
@@ -54,7 +50,7 @@ Bitcoin, in my opinion, represents freedom, decentralization, and innovation. Th
 - [Lightning Network](https://lightning.network) - Bitcoin's Layer 2 scaling solution
 - [Mempool.space](https://mempool.space) - Bitcoin blockchain explorer
 
-### Self-Custody Solutions
+### Keep you bitcoin safe
 
 For secure Bitcoin storage, consider hardware wallets like [Trezor](https://trezor.io?utm_source=github-originaleveres&utm_medium=readme&utm_campaign=bitcoin-dark-theme) - the original Bitcoin hardware wallet that keeps your private keys offline and secure.
 
