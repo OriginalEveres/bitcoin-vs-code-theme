@@ -1,8 +1,26 @@
 {
   "name": "bitcoin-dark",
-  "displayName": "bitcoin",
-  "description": "Visual Studio Code theme inspired by Bitcoin colors.",
-  "version": "0.0.1",
+  "displayName": "Bitcoin Dark Theme",
+  "description": "Bitcoin-inspired dark theme for your favorite code editor.",
+  "version": "1.0.0",
+  "publisher": "MatthewHusak",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/OriginalEveres/bitcoin-vs-code-theme"
+  },
+  "keywords": [
+    "bitcoin",
+    "cryptocurrency",
+    "crypto",
+    "dark theme",
+    "orange",
+    "btc"
+  ],
+  "icon": "icon.png",
+  "galleryBanner": {
+    "color": "#1a1a1a",
+    "theme": "dark"
+  },
   "engines": {
     "vscode": "^1.102.0"
   },
