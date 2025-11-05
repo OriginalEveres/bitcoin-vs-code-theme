@@ -4,8 +4,8 @@ A Bitcoin-inspired dark theme for Visual Studio Code featuring the Bitcoin alike
 
 > _"The root problem with conventional currency is all the trust that's required to make it work."_ - Satoshi Nakamoto
 
-![Bitcoin Dark Theme Mockup](mockup.jpg)
-![Bitcoin Dark Theme Screenshot](screenshot.png)
+![Bitcoin Dark Theme Mockup](https://raw.githubusercontent.com/OriginalEveres/bitcoin-vs-code-theme/main/bitcoin-dark/mockup.jpg)
+![Bitcoin Dark Theme Screenshot](https://raw.githubusercontent.com/OriginalEveres/bitcoin-vs-code-theme/main/bitcoin-dark/screenshot.png)
 
 ## Features
 
